@@ -1,0 +1,39 @@
+.todoform{
+ width: 500px;
+ margin: 0 auto;
+ margin-top: 50px;
+ /* border: 2px solid rgb(11, 11, 10); */
+ padding: 20px ;
+ box-shadow: 0 4px 6px rgba(0,0,0 ,0.1)  ;
+ background-color:white;
+ border-radius: 8px;
+}
+.todo_input{
+    width: 100%;
+    border: none;
+    display: block;
+    font-size: 20px;
+}
+.todo_input:focus{
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+.todo_form_div{
+    display: flex;
+}
+.todo_button{
+    background-color: #f7ca18;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    color: white;
+    display: inline-block;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow:  -1px 1px 2px 3px  rgba(0,0,0 ,0.1);
+}
+.todo_button:hover{
+    transition: all;
+    scale: 1.01;
+}

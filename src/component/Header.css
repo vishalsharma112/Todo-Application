@@ -1,0 +1,9 @@
+.header{
+    text-align: center;
+   padding: 30px ;
+    font-size: 70px;
+    background-color: #f7ca18;
+    font-weight: 600;
+    /* text-decoration: underline; */
+    text-transform: uppercase;
+}

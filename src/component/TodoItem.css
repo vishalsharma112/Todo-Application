@@ -1,0 +1,30 @@
+.todo{
+    
+    font-size: 20px;
+    margin: 0 auto;
+    color: #353935;
+}
+.todo_container{
+    padding: 20px;
+    font-weight: bold;
+
+}
+.todo_line{
+    border: 1px solid  #f4f4f4;
+
+}
+.delete_button{
+    float: right;
+    padding: 10px 25px;
+    margin-top: -6px;
+    border: none;
+    border-radius: 3px;
+    background-color: #f7ca18;
+    box-shadow:  0 2px 8px rgb(0, 0, 0,0.6);
+    color: white;
+    font-size: 18px;
+
+}
+.line_completed{
+    text-decoration: line-through;
+}
